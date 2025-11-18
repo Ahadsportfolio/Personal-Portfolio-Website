@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio - Jane Doe</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom font (Inter) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#4F46E5', // Indigo 600
+                        'secondary': '#10B981', // Emerald 500
+                        'dark-bg': '#1F2937', // Gray 800
+                        'light-bg': '#F3F4F6', // Gray 100
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for smooth scrolling and clean look */
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+        }
+        .section-padding {
+            padding: 4rem 1rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 6rem 4rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#hero" class="text-2xl font-bold text-primary hover:text-indigo-700 transition duration-300">
+                    Ataullah Ahad
+                </a>
+                <!-- Desktop Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#projects" class="text-gray-900 hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">Projects</a>
+                    <a href="#skills" class="text-gray-900 hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">Skills</a>
+                    <a href="#about" class="text-gray-900 hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">About</a>
+                    <a href="#contact" class="text-gray-900 hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">Contact</a>
+                </div>
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="menu-button" class="sm:hidden p-2 rounded-md text-gray-400 hover:text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary" aria-expanded="false">
+                    <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="sm:hidden hidden pb-2">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#projects" class="block text-gray-900 hover:bg-light-bg hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">Projects</a>
+                <a href="#skills" class="block text-gray-900 hover:bg-light-bg hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">Skills</a>
+                <a href="#about" class="block text-gray-900 hover:bg-light-bg hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">About</a>
+                <a href="#contact" class="block text-gray-900 hover:bg-light-bg hover:text-primary px-3 py-2 rounded-md text-base font-medium transition duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section-padding bg-light-bg">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <!-- Text Content -->
+            <div class="md:w-1/2 text-center md:text-left">
+                <p class="text-lg text-secondary font-semibold mb-3">Hello, I'm Ataullah Ahad.</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-4 text-gray-900">
+                    Building <span class="text-primary">Intuitive</span> & <span class="text-secondary">Elegant</span> Web Solutions.
+                </h1>
+                <p class="text-xl text-gray-600 mb-8">
+                    I am a Full-Stack Developer specializing in modern JavaScript frameworks and scalable cloud infrastructure. I turn complex problems into beautiful, functional code.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#projects" class="px-8 py-3 bg-primary text-white font-semibold rounded-lg shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="px-8 py-3 bg-white border border-primary text-primary font-semibold rounded-lg shadow-md hover:bg-indigo-50 transition duration-300">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+            <!-- Image Placeholder -->
+            <div class="md:w-1/2 flex justify-center">
+                <img 
+                    src="https://scontent.fcgp7-2.fna.fbcdn.net/v/t39.30808-6/577910402_854274003819873_3513702677570135600_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=d4XUvTyegBIQ7kNvwFeUTJ6&_nc_oc=AdkvAeo5DfyRY_97e57wl6Q4F3mseJofn8MMM9MHVBi6SxO9Y6WqwAjAQjWdbGEA0lI&_nc_zt=23&_nc_ht=scontent.fcgp7-2.fna&_nc_gid=oQf3r0uU1XJUSWWgtmwMAQ&oh=00_AfjzIzkZ3mxaJqwl_HgqZ9d-o86_gOQsC5YrlH2cwVTnxg&oe=69213038" 
+                    alt="Professional photo of Ataullah Ahad"
+                    class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-4 border-white shadow-2xl transition duration-500 hover:shadow-primary/50"
+                    onerror="this.onerror=null; this.src='https://placehold.co/400x400/4F46E5/FFFFFF?text=Jane+Doe';"
+                >
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-gray-900">My Recent Projects</h2>
+            <p class="text-xl text-center text-gray-600 mb-12">Showcasing my commitment to performance and design.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02] hover:shadow-2xl">
+                    <img 
+                        src="https://placehold.co/600x400/10B981/FFFFFF?text=Project+Atlas" 
+                        alt="Project Atlas Dashboard" 
+                        class="w-full h-48 object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/10B981/FFFFFF?text=Project+Atlas';"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Project Atlas</h3>
+                        <p class="text-gray-600 mb-4">
+                            A real-time data visualization dashboard built with React and D3.js, handling millions of records efficiently.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-secondary font-semibold hover:text-emerald-700 transition duration-300">
+                            View Demo
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.25 10v6a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h6M13 11l4-4M17 7l-4 4"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02] hover:shadow-2xl">
+                    <img 
+                        src="https://placehold.co/600x400/4F46E5/FFFFFF?text=E-commerce+Platform" 
+                        alt="E-commerce backend screenshot" 
+                        class="w-full h-48 object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/4F46E5/FFFFFF?text=E-commerce+Platform';"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Scalable Shop API</h3>
+                        <p class="text-gray-600 mb-4">
+                            Developed a performant, microservices-based e-commerce backend using Node.js, Express, and MongoDB.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-secondary font-semibold hover:text-emerald-700 transition duration-300">
+                            View Code
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02] hover:shadow-2xl">
+                    <img 
+                        src="https://placehold.co/600x400/F97316/FFFFFF?text=Mobile+Game+UI" 
+                        alt="Mobile Game UI" 
+                        class="w-full h-48 object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x400/F97316/FFFFFF?text=Mobile+Game+UI';"
+                    >
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2">Mobile PWA</h3>
+                        <p class="text-gray-600 mb-4">
+                            A Progressive Web App for community events, focusing on offline capabilities and seamless user experience.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-secondary font-semibold hover:text-emerald-700 transition duration-300">
+                            Read Case Study
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13M12 6.253C10.42 5.06 9.25 4.5 8 4.5 6.75 4.5 5.58 5.06 4 6.253M12 6.253v13M12 19.747c1.58 1.193 2.75 1.753 4 1.753 1.25 0 2.42-.56 4-1.753M12 19.747H4m16 0H12"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (Dark Background) -->
+    <section id="skills" class="section-padding bg-dark-bg text-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4">Technical Stack</h2>
+            <p class="text-xl text-center text-gray-400 mb-12">Technologies I enjoy working with and specialize in.</p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+                <!-- Skill 1 -->
+                <div class="text-center p-4 bg-gray-700/50 rounded-lg shadow-lg hover:bg-gray-700 transition duration-300">
+                    <div class="text-4xl mb-2 text-secondary">
+                        <!-- Placeholder Icon: React -->
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.31 16.31l-2.73-2.73c.47-.28.85-.66 1.13-1.13l2.73 2.73zM12 20.5c-4.72 0-8.5-3.78-8.5-8.5S7.28 3.5 12 3.5s8.5 3.78 8.5 8.5-3.78 8.5-8.5 8.5zm4.83-9.17l-1.42 1.42-1.41-1.41 1.41-1.42 1.42 1.41zm-6.17-6.17l1.41 1.41-1.41 1.42-1.42-1.42 1.42-1.41zM6.5 12c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5z"></path></svg>
+                    </div>
+                    <p class="text-lg font-medium">React</p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="text-center p-4 bg-gray-700/50 rounded-lg shadow-lg hover:bg-gray-700 transition duration-300">
+                    <div class="text-4xl mb-2 text-secondary">
+                        <!-- Placeholder Icon: Node.js -->
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM9 16.5c-1.38 0-2.5-1.12-2.5-2.5S7.62 11.5 9 11.5s2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5zM15 16.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
+                    </div>
+                    <p class="text-lg font-medium">Node.js</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="text-center p-4 bg-gray-700/50 rounded-lg shadow-lg hover:bg-gray-700 transition duration-300">
+                    <div class="text-4xl mb-2 text-secondary">
+                        <!-- Placeholder Icon: Python -->
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0-4c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0-4c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM4 18h16v2H4z"></path></svg>
+                    </div>
+                    <p class="text-lg font-medium">Python</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="text-center p-4 bg-gray-700/50 rounded-lg shadow-lg hover:bg-gray-700 transition duration-300">
+                    <div class="text-4xl mb-2 text-secondary">
+                        <!-- Placeholder Icon: AWS -->
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.5V14h-2v5.5H9v-7h6v7zM12 5c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                    </div>
+                    <p class="text-lg font-medium">AWS/Cloud</p>
+                </div>
+                <!-- Skill 5 -->
+                <div class="text-center p-4 bg-gray-700/50 rounded-lg shadow-lg hover:bg-gray-700 transition duration-300">
+                    <div class="text-4xl mb-2 text-secondary">
+                        <!-- Placeholder Icon: Database -->
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"></path></svg>
+                    </div>
+                    <p class="text-lg font-medium">PostgreSQL</p>
+                </div>
+                <!-- Skill 6 -->
+                <div class="text-center p-4 bg-gray-700/50 rounded-lg shadow-lg hover:bg-gray-700 transition duration-300">
+                    <div class="text-4xl mb-2 text-secondary">
+                        <!-- Placeholder Icon: Design -->
+                        <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-12h2v6h-2zm0 8h2v2h-2z"></path></svg>
+                    </div>
+                    <p class="text-lg font-medium">UX/UI Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-light-bg">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-gray-900">A Little About Me</h2>
+            <div class="max-w-3xl mx-auto mt-8 bg-white p-8 rounded-xl shadow-xl">
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    With over five years of experience in software development, I thrive on tackling complex, real-world challenges. My journey started with a deep curiosity for how large-scale systems communicate, leading me to specialize in full-stack architecture. I believe in writing clean, well-tested code and utilizing modern development practices like CI/CD and agile methodologies.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    Outside of coding, I'm an avid hiker and a strong advocate for open-source development. I am always looking for opportunities to learn new technologies and collaborate with passionate teams to build products that make a difference.
+                </p>
+                <a href="#contact" class="inline-block text-lg font-semibold text-primary hover:text-indigo-700 transition duration-300 border-b-2 border-primary hover:border-indigo-700">
+                    Let's Connect and Build Something Great
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 text-gray-900">Get In Touch</h2>
+            <p class="text-xl text-center text-gray-600 mb-12">I am currently open to new opportunities and collaborations.</p>
+
+            <div class="max-w-lg mx-auto bg-light-bg p-8 rounded-xl shadow-2xl">
+                <form onsubmit="handleContact(event)">
+                    <div class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:border-primary focus:ring-primary transition duration-150">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="email" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:border-primary focus:ring-primary transition duration-150">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" rows="4" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:border-primary focus:ring-primary transition duration-150"></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-4 py-3 bg-secondary text-white font-semibold rounded-lg shadow-lg hover:bg-emerald-600 transition duration-300 transform hover:scale-[1.01]">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Message Box for Alert replacement -->
+                <div id="contact-message" class="mt-6 p-4 text-sm rounded-lg text-center hidden" role="alert"></div>
+
+                <div class="mt-8 text-center text-gray-600">
+                    <p class="font-medium">Or reach out directly:</p>
+                    <p class="text-lg mt-2">
+                        Email: <a href="mailto:jane.doe@example.com" class="text-primary hover:text-indigo-700 transition duration-300">jane.doe@example.com</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-bg text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                    <!-- GitHub Icon -->
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.417 2.865 8.167 6.839 9.49l-.782-1.312c-1.396-.705-2.29-2.074-2.29-3.642 0-2.455 1.995-4.45 4.45-4.45s4.45 1.995 4.45 4.45c0 1.568-.894 2.937-2.29 3.642l-.782 1.312c3.974-1.323 6.839-5.073 6.839-9.49 0-5.523-4.477-10-10-10zm-1 16.5h2V12h-2v6.5zM12 10.5c.828 0 1.5-.672 1.5-1.5s-.672-1.5-1.5-1.5-1.5.672-1.5 1.5.672 1.5 1.5 1.5z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                    <!-- LinkedIn Icon -->
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.26c-.96 0-1.75-.79-1.75-1.76s.79-1.76 1.75-1.76 1.75.79 1.75 1.76-.79 1.76-1.75 1.76zm13.5 12.26h-3v-5.63c0-3.32-4-3.08-4 0v5.63h-3v-11h3v1.76c1.3-2.38 4-2.58 5 0v-.76h3v10.0zm-11-12h3v11h-3v-11z"/></svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-primary transition duration-300">
+                    <!-- Twitter/X Icon -->
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25c.036 0 .065.035.074.072l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L15.343 3.5h-1.93l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L12.413 3.5h-1.93l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L9.483 3.5H7.553l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L6.623 3.5H4.693l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L3.763 3.5H1.833l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L.863 3.5H-.067l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-1.067 3.5H-2.997l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-3.897 3.5H-5.827l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-6.727 3.5H-8.657l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-9.557 3.5H-11.487l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-12.417 3.5H-14.347l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-15.247 3.5H-17.177l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-18.077 3.5H-20l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-21.937 3.5H-23.867l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-24.797 3.5H-26.727l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-27.657 3.5H-29.587l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-30.517 3.5H-32.447l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-33.377 3.5H-35.307l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-36.237 3.5H-38.167l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-39.097 3.5H-41.027l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-41.957 3.5H-43.887l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-44.817 3.5H-46.747l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-47.677 3.5H-49.607l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-50.537 3.5H-52.467l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-53.397 3.5H-55.327l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-56.257 3.5H-58.187l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-59.117 3.5H-61.047l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-61.977 3.5H-63.907l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-64.837 3.5H-66.767l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-67.697 3.5H-69.627l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-70.557 3.5H-72.487l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-73.417 3.5H-75.347l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-76.277 3.5H-78.207l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-79.137 3.5H-81.067l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-81.997 3.5H-83.927l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-84.857 3.5H-86.787l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-87.717 3.5H-89.647l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-90.577 3.5H-92.507l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-93.437 3.5H-95.367l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-96.297 3.5H-98.227l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-99.157 3.5H-101.087l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-102.017 3.5H-103.947l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-104.877 3.5H-106.807l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-107.737 3.5H-109.667l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-110.597 3.5H-112.527l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-113.457 3.5H-115.387l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-116.317 3.5H-118.247l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-119.177 3.5H-121.107l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-122.037 3.5H-123.967l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-124.897 3.5H-126.827l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-127.757 3.5H-129.687l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-130.617 3.5H-132.547l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-133.477 3.5H-135.407l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-136.337 3.5H-138.267l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-139.197 3.5H-141.127l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-142.057 3.5H-143.987l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-144.917 3.5H-146.847l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-147.777 3.5H-149.707l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-150.637 3.5H-152.567l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-153.497 3.5H-155.427l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-156.357 3.5H-158.287l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-159.217 3.5H-161.147l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-162.077 3.5H-164.007l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-164.937 3.5H-166.867l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-167.797 3.5H-169.727l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-170.657 3.5H-172.587l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-173.517 3.5H-175.447l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-176.377 3.5H-178.307l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-179.237 3.5H-181.167l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-182.097 3.5H-184.027l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-184.957 3.5H-186.887l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-187.817 3.5H-189.747l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-190.677 3.5H-192.607l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-193.537 3.5H-195.467l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-196.397 3.5H-198.327l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-199.257 3.5H-201.187l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-202.117 3.5H-204.047l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-204.977 3.5H-206.907l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-207.837 3.5H-209.767l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-210.697 3.5H-212.627l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-213.557 3.5H-215.487l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-216.417 3.5H-218.347l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-219.277 3.5H-221.207l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-222.137 3.5H-224.067l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-225.027 3.5H-226.957l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-227.887 3.5H-229.817l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-230.747 3.5H-232.677l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-233.607 3.5H-235.537l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-236.467 3.5H-238.397l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-239.327 3.5H-241.257l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-242.187 3.5H-244.117l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-245.047 3.5H-246.977l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-247.907 3.5H-249.837l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-250.767 3.5H-252.697l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-253.627 3.5H-255.557l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-256.487 3.5H-258.417l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-259.347 3.5H-261.277l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-262.207 3.5H-264.137l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-265.067 3.5H-266.997l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-267.927 3.5H-269.857l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-270.787 3.5H-272.717l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-273.647 3.5H-275.577l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-276.507 3.5H-278.437l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-279.367 3.5H-281.297l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-282.227 3.5H-284.157l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-285.087 3.5H-287.017l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-287.947 3.5H-289.877l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-290.807 3.5H-292.737l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-293.667 3.5H-295.597l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-296.527 3.5H-298.457l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-299.387 3.5H-301.317l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-302.247 3.5H-304.177l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-305.107 3.5H-307.037l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-307.967 3.5H-309.897l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-310.827 3.5H-312.757l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-313.687 3.5H-315.617l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-316.547 3.5H-318.477l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-319.407 3.5H-321.337l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-322.267 3.5H-324.197l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-325.127 3.5H-327.057l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-327.987 3.5H-329.917l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-330.847 3.5H-332.777l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-333.707 3.5H-335.637l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-336.567 3.5H-338.497l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-339.427 3.5H-341.357l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-342.287 3.5H-344.217l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-345.147 3.5H-347.077l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-348.007 3.5H-349.937l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-350.867 3.5H-352.797l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-353.727 3.5H-355.657l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-356.587 3.5H-358.517l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-359.447 3.5H-361.377l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-362.307 3.5H-364.237l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-365.167 3.5H-367.097l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-368.027 3.5H-369.957l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-370.887 3.5H-372.817l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-373.747 3.5H-375.677l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-376.607 3.5H-378.537l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-379.467 3.5H-381.397l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-382.327 3.5H-384.257l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-385.187 3.5H-387.117l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-388.047 3.5H-389.977l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-390.907 3.5H-392.837l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-393.767 3.5H-395.697l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-396.627 3.5H-398.557l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-399.487 3.5H-401.417l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-402.347 3.5H-404.277l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-405.207 3.5H-407.137l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-408.067 3.5H-409.997l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-410.927 3.5H-412.857l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-413.787 3.5H-415.717l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-416.647 3.5H-418.577l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-419.507 3.5H-421.437l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-422.367 3.5H-424.297l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-425.227 3.5H-427.157l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-428.087 3.5H-430.017l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-430.947 3.5H-432.877l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-433.807 3.5H-435.737l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-436.667 3.5H-438.597l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-439.527 3.5H-441.457l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-442.387 3.5H-444.317l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-445.247 3.5H-447.177l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-448.107 3.5H-450.037l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-450.967 3.5H-452.897l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-453.827 3.5H-455.757l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-456.687 3.5H-458.617l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-459.547 3.5H-461.477l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-462.407 3.5H-464.337l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-465.267 3.5H-467.197l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-468.127 3.5H-470.057l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-470.987 3.5H-472.917l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-473.847 3.5H-475.777l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-476.707 3.5H-478.637l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-479.567 3.5H-481.497l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-482.427 3.5H-484.357l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-485.287 3.5H-487.217l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-488.147 3.5H-490.077l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-490.997 3.5H-492.927l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-493.857 3.5H-495.787l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-496.717 3.5H-498.647l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-499.577 3.5H-501.507l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-502.437 3.5H-504.367l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-505.297 3.5H-507.227l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-508.157 3.5H-510.087l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-511.017 3.5H-512.947l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-513.877 3.5H-515.807l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-516.737 3.5H-518.667l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-519.597 3.5H-521.527l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-522.457 3.5H-524.387l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-525.317 3.5H-527.247l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-528.177 3.5H-530.107l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-531.037 3.5H-532.967l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-533.897 3.5H-535.827l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-536.757 3.5H-538.687l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-539.617 3.5H-541.547l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-542.477 3.5H-544.407l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-545.337 3.5H-547.267l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-548.197 3.5H-550.127l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-551.057 3.5H-552.987l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-553.917 3.5H-555.847l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-556.777 3.5H-558.707l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-559.637 3.5H-561.567l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-562.497 3.5H-564.427l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-565.357 3.5H-567.287l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-568.217 3.5H-570.147l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-571.077 3.5H-573.007l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-573.937 3.5H-575.867l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-576.797 3.5H-578.727l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-579.657 3.5H-581.587l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-582.517 3.5H-584.447l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-585.377 3.5H-587.307l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.567L-588.237 3.5H-590.167l.968 1.838c.11.206.015.467-.205.578l-1.42 2.248-1.566-.783.782-1.565c.102-.204.007-.456-.201-.56
